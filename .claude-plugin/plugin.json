@@ -1,0 +1,1 @@
+{ "name": "todo", "version": "0.1.0", "description": "Dashboard beside the chat: context, usage limits, cache and a todo list per project folder", "types": "./types/index.d.ts", "license": "MIT" }
