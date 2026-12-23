@@ -4,7 +4,7 @@ A Claude Code mod that opens a dashboard pane beside the chat: what the session 
 
 - **Header**: project folder, git branch with changed-file count, model, reasoning effort, session time, turns and cost.
 - **Usage**: context window fill with a little "weather" (☀ clear → ↯ compact soon), the 5-hour and 7-day rate limits with time to reset and a pace marker (`┼` = where you would be at an even pace; you get "under pace", "on pace", "ahead of pace" or "⚠ out in …"), and whether the prompt cache is still warm.
-- **Todo**: one list per project folder, kept across sessions and `/clear`. Click an item to mark it done, `+` to add one, the trash icon to clear done items, `?` for the commands.
+- **Todo**: one list per project folder, kept across sessions and `/clear`. Items are numbered as `/todo done` and `/todo rm` expect, and a long list scrolls inside its card while the rest of the dashboard stays put. Each item shows its first two lines; `▸` opens a long one in full (the Usage card steps aside meanwhile) and `▾` closes it. Click an item to mark it done, `+` to add one, the trash icon to clear done items, `?` for the commands.
 
 Done is final: nothing reopens an item. If work comes back, add a new one.
 
@@ -34,6 +34,7 @@ In the desktop app: click + next to the prompt box, then Plugins, Add marketplac
 | Add an item | `/todo buy milk` |
 | Mark item 2 done | `/todo done 2` (or `/todo done buy milk`) |
 | Remove item 2 | `/todo rm 2` |
+| Remove items 2 and 3 | `/todo rm 2 3` (`done` takes several too) |
 | Remove all done items | `/todo clear` |
 
 The dashboard opens by itself at start-up when the terminal is about 144 columns wide or more; otherwise use `/todo`.

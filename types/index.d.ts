@@ -21,6 +21,6 @@ export type Stats = {
 
 declare module 'claude-code' {
   interface PluginState {
-    todo: { items: Shaped<Item[]>; stats: Shaped<Stats | null>; adding: Shaped<boolean>; effort: Shaped<string | null>; showHelp: Shaped<boolean> }
+    todo: { items: Shaped<Item[]>; stats: Shaped<Stats | null>; adding: Shaped<number>; effort: Shaped<string | null>; showHelp: Shaped<boolean>; reading: Shaped<string | null> }
   }
 }
